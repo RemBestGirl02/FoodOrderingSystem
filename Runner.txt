@@ -1,0 +1,2 @@
+0123,Nana,0925,0182525515,CFMOTO 675NK,NANA1231,Available,0.0,Taking order
+1231,Bai,1020,01162074904,Perodua Myvi,JLF5677,Available,0.0,Taking order

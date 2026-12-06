@@ -1,0 +1,8 @@
+1,Curry Rice,Food,VenI,Available,Japanese Curry Rice,11.0
+2,Tonkotsu Ramen,Food,VenI,Available,Tonkotsu Broth Ramen,13.0
+3,Chicken Rice,Food,VendI,Available,Chicken Rice,7.0
+4,Sushi,Food,VenI,Available,just sushi lo,4.0
+5,Curry udon,Food,VenI,Available,Japanese Curry Udon,15.0
+7,Green Tea,Drinks,VenI,Available,Japanese Green Tea,4.0
+8,Matcha ice cream,Dessert,VenI,Available,ice cream,5.9
+9,Chicken Ramen,Food,VenI,Available,Ramen,11.0
